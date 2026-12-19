@@ -1,0 +1,41 @@
+name: Fabricar vídeos
+on:
+  workflow_dispatch:
+    inputs:
+      pieza:
+        description: "Número de pieza (01, 02…) o 'todas'"
+        required: true
+        default: "todas"
+      voz:
+        description: "Motor de voz"
+        type: choice
+        options: [edge, ninguna]
+        default: edge
+permissions:
+  contents: read
+jobs:
+  fabricar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --quiet pillow edge-tts
+      - name: Fabricar
+        run: |
+          if [ "${{ inputs.pieza }}" = "todas" ]; then
+            python fabrica/fabrica.py --todas --voz "${{ inputs.voz }}"
+          else
+            python fabrica/fabrica.py --pieza "${{ inputs.pieza }}" --voz "${{ inputs.voz }}"
+          fi
+      - name: Entregar
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-${{ inputs.pieza }}
+          path: salida/
+          retention-days: 14

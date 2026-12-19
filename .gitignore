@@ -1,0 +1,10 @@
+# Producto de pago y material privado: NUNCA en este repositorio público
+kit/
+privado/
+*.zip
+.env
+*.key
+*_key
+salida/
+trabajo/
+__pycache__/

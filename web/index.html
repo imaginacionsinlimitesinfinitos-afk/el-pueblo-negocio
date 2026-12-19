@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Pueblo · Trabaja con IA sin perder el hilo</title>
+<meta name="description" content="El Kit del Alcalde: cinco piezas de papel para trabajar con ChatGPT, Claude o Gemini en proyectos largos sin perder el hilo. Nacido de cicatrices reales.">
+<meta property="og:title" content="El Kit del Alcalde · El Pueblo">
+<meta property="og:description" content="Cómo trabajar con IA en proyectos largos sin perder el hilo.">
+<style>
+  :root{
+    --papel:#f6f1e7; --tinta:#1f1b16; --suave:#6b6258; --linea:#d9cfbf;
+    --sello:#9c3b22; --sello-osc:#7a2c18; --tarjeta:#fffdf8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --papel:#17140f; --tinta:#ece4d6; --suave:#a89d8e; --linea:#3a332a;
+           --sello:#d8754f; --sello-osc:#e88b66; --tarjeta:#1f1b15; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+       font:18px/1.6 Georgia,"Iowan Old Style","Palatino Linotype",serif}
+  .ancho{max-width:720px;margin:0 auto;padding:0 22px}
+  header{padding:18px 0;border-bottom:1px solid var(--linea)}
+  header .ancho{display:flex;justify-content:space-between;align-items:center}
+  .marca{font-variant:small-caps;letter-spacing:.08em;font-weight:bold}
+  header a{color:var(--sello);text-decoration:none;font:600 15px/1 system-ui,sans-serif}
+  .heroe{padding-top:72px;padding-bottom:48px}
+  .epigrafe{font-style:italic;color:var(--suave);margin:0 0 18px}
+  h1{font-size:clamp(34px,6vw,52px);line-height:1.08;margin:0 0 20px;letter-spacing:-.01em}
+  h2{font-size:28px;line-height:1.2;margin:0 0 16px}
+  .entrada{font-size:21px;color:var(--suave);margin:0 0 32px}
+  .boton{display:inline-block;background:var(--sello);color:#fff;padding:15px 26px;border-radius:6px;
+         font:600 17px/1 system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
+  .boton:hover{background:var(--sello-osc)}
+  .boton.sec{background:transparent;color:var(--sello);border:2px solid var(--sello)}
+  .acciones{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .nota{font:14px/1.4 system-ui,sans-serif;color:var(--suave);margin-top:12px}
+  section{padding:56px 0;border-top:1px solid var(--linea)}
+  ul.dolor{padding:0;list-style:none;margin:0}
+  ul.dolor li{padding:10px 0 10px 30px;position:relative;border-bottom:1px dashed var(--linea)}
+  ul.dolor li::before{content:"✕";position:absolute;left:0;color:var(--sello);font-weight:bold}
+  .piezas{display:grid;gap:14px;margin-top:24px}
+  .pieza{background:var(--tarjeta);border:1px solid var(--linea);border-radius:8px;padding:18px 20px}
+  .pieza b{display:block;font-size:19px}
+  .pieza span{color:var(--suave);font-size:16px}
+  blockquote{margin:24px 0;padding:18px 22px;border-left:4px solid var(--sello);background:var(--tarjeta);
+             font-style:italic}
+  blockquote small{display:block;font-style:normal;color:var(--suave);margin-top:8px;font-size:15px}
+  .oferta{background:var(--tarjeta);border:2px solid var(--tinta);border-radius:10px;padding:30px 26px}
+  .precio{font-size:44px;font-weight:bold;margin:8px 0}
+  .precio s{font-size:24px;color:var(--suave);font-weight:normal;margin-left:10px}
+  .oferta ul{padding-left:20px}
+  form.lista{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  form.lista input{flex:1 1 240px;padding:14px;border:1px solid var(--linea);border-radius:6px;
+                   background:var(--tarjeta);color:var(--tinta);font:16px system-ui,sans-serif}
+  details{border-bottom:1px solid var(--linea);padding:14px 0}
+  summary{cursor:pointer;font-weight:bold}
+  footer{padding:40px 0;color:var(--suave);font:14px/1.5 system-ui,sans-serif;border-top:1px solid var(--linea)}
+</style>
+</head>
+<body>
+
+<header><div class="ancho">
+  <span class="marca">El Pueblo</span>
+  <a href="#kit">El Kit del Alcalde →</a>
+</div></header>
+
+<main>
+<div class="ancho heroe">
+  <p class="epigrafe">«Lo que está, fue. Lo que no está, no fue.»</p>
+  <h1>Trabaja con IA en proyectos largos sin perder el hilo.</h1>
+  <p class="entrada">Cinco piezas de papel que convierten a ChatGPT, Claude o Gemini en una
+  cuadrilla que retoma el trabajo en treinta segundos. Nacidas de cicatrices reales, no de la teoría.</p>
+  <div class="acciones">
+    <a class="boton" href="#kit">Ver el Kit del Alcalde</a>
+    <a class="boton sec" href="#gratis">Plantilla gratis</a>
+  </div>
+</div>
+
+<section><div class="ancho">
+  <h2>Si has usado una IA más de una tarde, esto te suena</h2>
+  <ul class="dolor">
+    <li>Abres un chat nuevo y no recuerda nada. Vuelves a explicarlo todo.</li>
+    <li>A las tres semanas, ni tú recuerdas por qué decidiste lo que decidiste.</li>
+    <li>La IA contradice lo que acordasteis ayer, y no sabes quién tiene razón.</li>
+    <li>Dice «ya está terminado». No lo está.</li>
+    <li>Un día se te cuela una contraseña donde no debía.</li>
+  </ul>
+  <p>Nada de esto se arregla con un prompt mejor. Se arregla con un sistema.</p>
+</div></section>
+
+<section><div class="ancho">
+  <h2>De dónde sale esto</h2>
+  <p>El Pueblo es un proyecto real: un pueblo de agentes de IA construido desde un móvil,
+  por alguien que no era programador. Tiene ayuntamiento, laboratorios, validadores que a
+  veces no se ponen de acuerdo… y una Constitución con ocho leyes.</p>
+  <p>Cada ley nació de un error. Debajo de cada una está escrita su cicatriz.</p>
+  <blockquote>Ley 4 — De los techos. Ninguna caja arranca sin techos: tokens, turnos y tiempo.
+    El techo no es castigo: es el permiso de obra que protege al propio dueño.
+    <small>Cicatriz: el 429 del circo. Unos agentes conversaron tanto que la API los bloqueó.</small>
+  </blockquote>
+  <p>El Kit del Alcalde es ese método, limpio y listo para tu proyecto.</p>
+</div></section>
+
+<section id="kit"><div class="ancho">
+  <h2>Las cinco piezas</h2>
+  <div class="piezas">
+    <div class="pieza"><b>1 · La Carta</b><span>Las reglas que no se negocian, cada una con su cicatriz. Si la IA las contradice, gana la Carta.</span></div>
+    <div class="pieza"><b>2 · El Relevo de obra</b><span>Una página que pegas al abrir cada chat. La IA sabe dónde estáis en treinta segundos.</span></div>
+    <div class="pieza"><b>3 · El Pliego</b><span>Qué significa «terminado», en comprobaciones de sí o no. Se acabó el «ya está» que no está.</span></div>
+    <div class="pieza"><b>4 · El Registro de actas</b><span>Un cuaderno donde solo se añade. Cada hecho cita su causa. El pasado no se edita.</span></div>
+    <div class="pieza"><b>5 · El Libro de cicatrices</b><span>Cada error deja una regla. Una cicatriz sin ley es un error que se repetirá.</span></div>
+  </div>
+
+  <div class="oferta" style="margin-top:36px">
+    <strong>El Kit del Alcalde</strong>
+    <div class="precio">19 €<s>29 €</s></div>
+    <p class="nota" style="margin-top:0">Precio de lanzamiento. Pago único, sin suscripción.</p>
+    <ul>
+      <li>Guía del método con ejemplos reales de El Pueblo</li>
+      <li>5 plantillas listas para rellenar</li>
+      <li>6 prompts para copiar: arranque, cierre, auditoría, verificación, prueba de la cita y cicatriz</li>
+      <li>Funciona con ChatGPT, Claude, Gemini o la IA que uses</li>
+      <li>No hace falta saber programar</li>
+    </ul>
+    <!-- SUSTITUIR por el enlace de compra de Lemon Squeezy -->
+    <a class="boton" href="#ENLACE_LEMON_SQUEEZY">Comprar el Kit · 19 €</a>
+    <p class="nota">Descarga inmediata en PDF y Markdown. Garantía de 14 días: si no te sirve, te devolvemos el dinero.</p>
+  </div>
+</div></section>
+
+<section id="gratis"><div class="ancho">
+  <h2>Empieza gratis: la plantilla del Relevo</h2>
+  <p>La pieza que más tiempo ahorra, gratis. Te llega por correo junto con las historias de cómo nació cada ley.</p>
+  <!-- SUSTITUIR el action por el del formulario de Kit (o pegar su código de inserción) -->
+  <form class="lista" action="#ACCION_FORMULARIO_KIT" method="post">
+    <input type="text" name="fields[first_name]" placeholder="Tu nombre" aria-label="Tu nombre">
+    <input type="email" name="email_address" placeholder="Tu correo" required aria-label="Tu correo">
+    <button class="boton" type="submit">Quiero la plantilla</button>
+  </form>
+  <p class="nota">Un correo a la semana como mucho. Te das de baja con un clic. Al apuntarte aceptas la <a href="privacidad.html" style="color:inherit">política de privacidad</a>: tus datos los gestiona Kit, solo para enviarte estos correos.</p>
+</div></section>
+
+<section><div class="ancho">
+  <h2>Preguntas</h2>
+  <details><summary>¿Necesito saber programar?</summary><p>No. Son documentos de texto y prompts para copiar. Si programas, también te sirve: el método es el mismo.</p></details>
+  <details><summary>¿Con qué IA funciona?</summary><p>Con cualquiera que acepte texto: ChatGPT, Claude, Gemini, Copilot… El sistema vive fuera del chat, así que puedes cambiar de IA sin perder nada.</p></details>
+  <details><summary>¿Para qué tipo de proyectos?</summary><p>Para cualquiera que dure más de una sesión: escribir un libro, montar un negocio, programar una app, preparar unas oposiciones, organizar un evento.</p></details>
+  <details><summary>¿En qué formato llega?</summary><p>Un PDF para leer y las plantillas en Markdown, que se abren con cualquier editor, Notion, Obsidian o Google Docs.</p></details>
+  <details><summary>¿Quién está detrás?</summary><p>Pupi, fundador de El Pueblo. Los textos del canal los narra «el Cronista del Pueblo», una voz generada con IA, y siempre se indica. Las historias son reales.</p></details>
+</div></section>
+</main>
+
+<footer><div class="ancho">
+  El Pueblo · «La memoria es sagrada. El pasado no se edita: se anexa.»<br>
+  <!-- SUSTITUIR: enlaces a aviso legal, privacidad y redes cuando existan -->
+  <a href="aviso-legal.html" style="color:inherit">Aviso legal</a> · <a href="privacidad.html" style="color:inherit">Privacidad</a>
+</div></footer>
+
+</body>
+</html>

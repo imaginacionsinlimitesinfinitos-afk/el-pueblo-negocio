@@ -1,0 +1,127 @@
+{
+ "serie": "Las cicatrices de El Pueblo",
+ "aviso": "Narración generada con IA · historia real",
+ "piezas": [
+  {
+   "pieza": "01",
+   "titulo": "Le di a una IA las llaves de mi casa",
+   "fecha": "2027-01-11",
+   "gancho": "Le di a una IA las llaves de mi casa. Literalmente.",
+   "hechos": "Estaba construyendo un pueblo de agentes de IA desde el móvil. En plena sesión, para ir rápido, pegué una llave de API en el chat. Una llave es como la tarjeta de crédito de tu cuenta: quien la tiene, gasta a tu nombre. Y yo acababa de dejarla escrita en una conversación que no controlo.",
+   "ley": "Así nació la Ley 6 de El Pueblo: las llaves nunca viajan por el chat. Viven en un llavero, fuera del proyecto. Y si una llave se escapa, no se esconde: se cambia.",
+   "cta": "Sígueme: cada semana, una cicatriz nueva.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "02",
+   "titulo": "La IA no recuerda nada. Y no es un fallo.",
+   "fecha": "2027-01-13",
+   "gancho": "Cada mañana trabajo con un equipo brillante que no recuerda nada de ayer.",
+   "hechos": "Cada chat nuevo con una IA empieza de cero. Yo perdía media hora en cada sesión explicando otra vez el proyecto. Hasta que hice lo que hacen los hospitales en el cambio de turno: una sola hoja con el estado de todo.",
+   "ley": "Se llama el Relevo de obra. Una página que pegas al abrir el chat: qué está hecho y comprobado, qué toca hoy, qué queda pendiente. Y al cerrar, la escribe la propia IA.",
+   "cta": "La plantilla está gratis en el enlace del perfil.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "03",
+   "titulo": "El 429 del circo",
+   "fecha": "2027-01-15",
+   "gancho": "Monté un circo de agentes de IA. La API me echó a patadas.",
+   "hechos": "Puse a varios agentes a conversar entre ellos, sin límite. Se emocionaron. Tanto, que el servicio de IA dejó de responder con un error: 429, demasiadas peticiones. El experimento murió a mitad.",
+   "ley": "Ley 4 de El Pueblo, la de los techos: nada arranca sin límite de tokens, de turnos y de tiempo. El techo no es un castigo. Es el permiso de obra que te protege de ti mismo.",
+   "cta": "Sígueme: cada semana, una cicatriz nueva.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "04",
+   "titulo": "'Ya está terminado', dijo la IA. No lo estaba.",
+   "fecha": "2027-01-18",
+   "gancho": "La frase más peligrosa de la IA: 'ya está terminado'.",
+   "hechos": "Le pedía a la IA que terminara algo y siempre decía que sí. Luego lo probaba y no funcionaba. El problema no era la IA. Era yo: nunca le había dicho qué significaba 'terminado'.",
+   "ley": "Ahora cada encargo lleva un pliego: una lista de comprobaciones de sí o no. Si todas son 'sí', está terminado. Si una es 'no', no lo está, diga lo que diga nadie.",
+   "cta": "La plantilla está gratis en el enlace del perfil.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "05",
+   "titulo": "Mi proyecto tiene Constitución",
+   "fecha": "2027-01-20",
+   "gancho": "Mi proyecto con IA tiene Constitución. Y le ha salvado la vida.",
+   "hechos": "Cuatro principios y ocho leyes. Parece exagerado, hasta que la IA te propone algo que contradice lo que acordasteis hace un mes. ¿Quién tiene razón? Sin papel, gana el último que habló.",
+   "ley": "Con una Carta, gana la Carta. Y el truco: cada ley lleva escrita su cicatriz, el error que la hizo necesaria. Una regla sin historia se salta. Una regla con cicatriz se respeta. También la IA.",
+   "cta": "Sígueme: cada semana, una cicatriz nueva.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "06",
+   "titulo": "El pasado no se edita",
+   "fecha": "2027-01-22",
+   "gancho": "En mi proyecto está prohibido borrar. Ni siquiera los errores.",
+   "hechos": "Llevo un registro donde solo se puede añadir. Si me equivoco, no corrijo la línea: añado otra que dice 'la anterior era errónea, por esto'. Parece manía, hasta el día que algo falla y necesitas saber exactamente qué pasó.",
+   "ley": "Principio 1 de El Pueblo: la memoria es sagrada. El pasado no se edita, se anexa. Un registro que se puede borrar no prueba nada.",
+   "cta": "El método completo, en el Kit del Alcalde. Enlace en el perfil.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "07",
+   "titulo": "Dos jueces que no se ponían de acuerdo",
+   "fecha": "2027-01-25",
+   "gancho": "Puse a dos IA a juzgar el mismo trabajo. Dictaron lo contrario.",
+   "hechos": "En El Pueblo hay dos validadores. El A revisa lo mecánico: ¿se cumplieron las reglas medibles? El B revisa el criterio. Un día, A dijo 'conforme' y B dijo 'no conforme'. Lo fácil era hacer caso a uno. Lo que hice fue anotarlo como caso abierto.",
+   "ley": "Una discrepancia no es un fallo: es información. Lo que uno ve y el otro no es justo donde está el problema. Por eso no se borra; se investiga.",
+   "cta": "Sígueme: cada semana, una cicatriz nueva.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "08",
+   "titulo": "Que pasara después no significa que lo causara",
+   "fecha": "2027-01-27",
+   "gancho": "El error más viejo de cualquier auditoría. Yo también lo cometí.",
+   "hechos": "Algo falló justo después de un cambio, y di por hecho que el cambio era el culpable. No lo era. Dos cosas seguidas no son causa y efecto.",
+   "ley": "La Ley del Hilo: cada hecho que sea consecuencia de otro cita su causa por escrito. Y si nadie escribió la causa, no se inventa: se dice 'causa desconocida'. Eso también es un dato.",
+   "cta": "La plantilla está gratis en el enlace del perfil.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "09",
+   "titulo": "La llave de 53 caracteres",
+   "fecha": "2027-01-29",
+   "gancho": "Mi detector de contraseñas filtradas no vio una. Medía 53 caracteres.",
+   "hechos": "Usaba un buscador de secretos que reconoce los formatos conocidos. Pero mi llave tenía un formato nuevo, y pasó por delante sin que nadie la viera.",
+   "ley": "Ley 7, la aduana: nada sale del proyecto sin revisarse en tres capas. Patrones conocidos, mis llaves reales y los nombres de archivo peligrosos. Buscar solo lo conocido es mirar solo donde hay luz.",
+   "cta": "Sígueme: cada semana, una cicatriz nueva.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "10",
+   "titulo": "(reservada)",
+   "fecha": "2027-02-01",
+   "gancho": "",
+   "hechos": "",
+   "ley": "",
+   "cta": "El método completo, en el Kit del Alcalde. Enlace en el perfil.",
+   "estado": "bloqueada",
+   "nota": "Pendiente de verificación del alcalde. Texto en el material privado."
+  },
+  {
+   "pieza": "11",
+   "titulo": "Mi IA tiene prohibido inventar",
+   "fecha": "2027-02-03",
+   "gancho": "Le pido resúmenes a la IA con una condición: si inventa, no se publica.",
+   "hechos": "La IA escribe precioso, pero a veces añade cosas que no pasaron. Así que cada frase de sus resúmenes tiene que citar la fuente que la respalda. Si cita algo que no existe, o se calla algo importante, el resumen se descarta.",
+   "ley": "La prueba de la cita. El estilo es libre; los hechos, no. Y un consejo: comprueba tú dos citas al azar. Si una falla, no te fíes del resto.",
+   "cta": "La plantilla está gratis en el enlace del perfil.",
+   "estado": "pendiente_revision"
+  },
+  {
+   "pieza": "12",
+   "titulo": "Todo lo que aprendí construyendo un pueblo con IA",
+   "fecha": "2027-02-05",
+   "gancho": "Seis meses construyendo un pueblo con IA. Cuatro lecciones.",
+   "hechos": "Uno: lo que no está escrito, no pasó. Dos: terminado es lo que dice el pliego, no lo que dice quien lo hizo. Tres: el pasado no se edita, se anexa. Cuatro: cada error deja una regla.",
+   "ley": "Lo junté todo en un método: el Kit del Alcalde. Cinco piezas de papel para trabajar con IA en proyectos largos sin perder el hilo.",
+   "cta": "El método completo, en el Kit del Alcalde. Enlace en el perfil.",
+   "estado": "pendiente_revision"
+  }
+ ]
+}
